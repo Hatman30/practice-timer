@@ -27,3 +27,5 @@ A desktop interval timer built mainly with Tkinter. Set a total timer length, a 
 - Show the remaining time of an interval
 
 # Preview
+
+<img width="618" height="346" alt="Screenshot 2026-12-16 164827" src="https://github.com/user-attachments/assets/2e42c6be-2b17-4132-a262-ff6a21946c30" />
